@@ -36,7 +36,7 @@ const FUR={
  vanity:{r:'bed',n:'云朵梳妆台',c:80,m:28,t:'floor',size:[4,2]},
  planter:{r:'yard',n:'小花圃',c:26,m:10,t:'floor',size:[4,2]},
  catbox:{r:'bed',n:'会动的纸箱',m:0,t:'floor',keep:1,size:[2,2]},
- cat:{r:'bed',n:'猫咪团团',m:15,t:'floor',keep:1,size:[2,2]},
+ cat:{r:'bed',n:'猫咪圈圈',m:15,t:'floor',keep:1,size:[2,2]},
  tub:{r:'bath',n:'泡泡浴缸',c:130,t:'floor',size:[6,3]},
  sink:{r:'bath',n:'圆圆洗手台',c:80,t:'floor',size:[3,2]},
  washer:{r:'bath',n:'滚筒洗衣机',c:95,t:'floor',size:[3,3]},

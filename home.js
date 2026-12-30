@@ -231,7 +231,7 @@ function collectLevels(){
   return {start,cat,gifts};
 }
 function welcomeCat(){
-  modal(`<h2>纸箱里有动静……</h2><div class="pv one">${furPic('cat')}</div><p>家里越来越温馨，猫咪团团决定住下来！<br>它还带了花草袋和金币袋当见面礼。</p><button class="btn big" data-a="close">欢迎回家</button>`);
+  modal(`<h2>纸箱里有动静……</h2><div class="pv one">${furPic('cat')}</div><p>家里越来越温馨，猫咪圈圈决定住下来！<br>它还带了花草袋和金币袋当见面礼。</p><button class="btn big" data-a="close">欢迎回家</button>`);
 }
 function levelUp(){
   if(M||$('home').hidden||!$('win').hidden||!$('stock').hidden||!$('shop').hidden)return;
